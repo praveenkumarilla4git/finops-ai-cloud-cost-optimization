@@ -55,7 +55,6 @@ The current backend uses illustrative cost data for:
 
 ## Repository Structure
 
-```text
 finops-ai-cloud-cost-optimization/
 │
 ├── finops-ai/
@@ -65,7 +64,7 @@ finops-ai-cloud-cost-optimization/
 │
 ├── .gitignore
 └── README.md
-```
+
 
 Additional components such as the frontend and database layer are planned for future development.
 
@@ -81,58 +80,48 @@ Verify your Python installation:
 
 For Windows:
 
-```powershell
 py -3.13 --version
 python3.13 --version
 
 ### 1. Clone the Repository
 
-```powershell
 git clone https://github.com/praveenkumarilla4git/finops-ai-cloud-cost-optimization.git
 cd finops-ai-cloud-cost-optimization
-```
+
 
 ### 2. Navigate to the Backend
 
-```powershell
 cd finops-ai/backend
-```
 
 ### 3. Create a Virtual Environment
 
-```powershell
 py -3.13 -m venv .venv
-```
 
 ### 4. Activate the Virtual Environment
 
 For Windows PowerShell:
 
-```powershell
 .\.venv\Scripts\Activate.ps1
-```
+
 
 For Linux or macOS:
 
-```bash
 source .venv/bin/activate
-```
+
 
 ### 5. Install Dependencies
 
-```powershell
 python -m pip install -r requirements.txt
-```
+
 
 ### 6. Start the Backend
 
-```powershell
 python -m uvicorn main:app --reload
-```
+
 
 The application should now be available at:
 
-`http://127.0.0.1:8000`
+http://127.0.0.1:8000
 
 ## API Access
 
